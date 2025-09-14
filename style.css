@@ -1,0 +1,28 @@
+*{
+    background-color: rgb(61, 137, 137);
+    padding: 0%;
+    border: 0;
+    margin: 0%;
+}
+body{
+    display: grid;
+    grid-template-columns: 1fr 80vh 1fr;
+    grid-template-rows: auto;
+    grid-template-areas: 
+        "header header header"
+        "main main main"
+        "footer footer footer";
+}
+main{
+    grid-area: main;
+    background-color: cadetblue;
+}
+header{
+    grid-area: header;
+    background-color: rgb(81, 64, 154);
+
+}
+footer{
+    grid-area: footer;
+    background-color: chocolate;
+}
